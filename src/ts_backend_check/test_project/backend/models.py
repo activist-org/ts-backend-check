@@ -3,7 +3,7 @@
 Example backend model file that has both valid and invalid TS interface files in test_project/frontend.
 """
 
-from django.db import models  # ty: ignore[unresolved-import]
+from django.db import models  # ty: ignore[import-not-found]
 
 
 class EventModel(models.Model):
