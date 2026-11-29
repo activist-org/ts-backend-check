@@ -10,6 +10,12 @@ See the [releases for ts-backend-check](https://codeberg.org/activist-org/ts-bac
 
 Emojis for the following are chosen based on [gitmoji](https://gitmoji.dev/).
 
+## ts-backend-check v1.7.1
+
+### ⬆️ Dependencies
+
+- All production and development dependencies were updated.
+
 ## ts-backend-check 1.7.0
 
 ### ✨ Features

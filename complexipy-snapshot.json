@@ -5,7 +5,7 @@
     "functions": [
       {
         "name": "TypeChecker::check",
-        "complexity": 18
+        "complexity": 14
       }
     ]
   },
@@ -15,7 +15,45 @@
     "functions": [
       {
         "name": "DjangoModelVisitor::visit_Assign",
-        "complexity": 16
+        "complexity": 13
+      }
+    ]
+  },
+  {
+    "path": "src/ts_backend_check/cli/generate_config_file.py",
+    "file_name": "generate_config_file.py",
+    "functions": [
+      {
+        "name": "config_file_validation",
+        "complexity": 13
+      },
+      {
+        "name": "configure_model_interface_entries",
+        "complexity": 15
+      },
+      {
+        "name": "prompt_yes_no",
+        "complexity": 15
+      }
+    ]
+  },
+  {
+    "path": "src/ts_backend_check/cli/generate_test_project.py",
+    "file_name": "generate_test_project.py",
+    "functions": [
+      {
+        "name": "check_and_generate_yaml_config_file_for_test_project",
+        "complexity": 14
+      }
+    ]
+  },
+  {
+    "path": "src/ts_backend_check/cli/main.py",
+    "file_name": "main.py",
+    "functions": [
+      {
+        "name": "main",
+        "complexity": 13
       }
     ]
   }
